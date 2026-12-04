@@ -1,0 +1,21 @@
+MONITOR DE DISPONIBILIDADE SEFAZ — versão inicial
+
+Mostra três bolinhas na área de notificação do Windows, perto do relógio:
+Autorização, Status serviço e Recepção evento. Passe o mouse sobre cada bolinha
+para identificar o serviço. Clique com o botão direito para abrir o monitor,
+atualizar, acessar o portal ou sair. A janela mostra todos os serviços da tabela.
+
+COMO USAR
+1. Extraia todos os arquivos do ZIP para uma pasta permanente.
+2. Instale Python 3 para Windows do site oficial https://www.python.org/downloads/;
+   marque a opção para adicionar o Python ao PATH.
+3. Abra INICIAR.bat. Na primeira vez ele instala pystray e Pillow pelo pip.
+4. Escolha o estado na janela. A escolha é salva para a próxima execução.
+5. O aplicativo consulta o portal a cada 5 minutos. Fechar a janela a oculta;
+   para encerrar, clique com o botão direito em uma bolinha e escolha Sair.
+
+O Windows pode agrupar os ícones dentro da seta ^ perto do relógio. Para mantê-los
+visíveis, ajuste os ícones da área de notificação nas configurações do Windows.
+Cinza significa que não há dado atual ou que o portal não informa o serviço.
+A data mostrada é a última verificação informada pelo portal; os dados não são
+instantâneos. O indicador depende do acesso ao portal oficial pela sua rede.
